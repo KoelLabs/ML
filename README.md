@@ -10,7 +10,7 @@
 ![Zizmor](https://github.com/KoelLabs/ML/actions/workflows/zizmor.yml/badge.svg)
 ![Gitleaks Secret Scanning](https://github.com/KoelLabs/ML/actions/workflows/gitleaks.yml/badge.svg)
 
-Contains the EDA, training, evaluation, and data processing code for Koel Labs. Evaluation results will be made available via [Hugging Face Leaderboards](https://huggingface.co/spaces/KoelLabs/IPA-Transcription-EN). Cleaned datasets and model weights will also be made available via [Hugging Face](https://huggingface.co/KoelLabs).
+Contains the EDA, training, evaluation, and data processing code for Koel Labs. Evaluation results are available on our [English IPA Transcription Leaderboard](https://huggingface.co/spaces/KoelLabs/IPA-Transcription-EN). Explore our published [model weights](https://huggingface.co/KoelLabs/models) and [processed datasets](https://huggingface.co/KoelLabs/datasets) on [Hugging Face](https://huggingface.co/KoelLabs).
 
 Read about all our repositories [here](https://github.com/KoelLabs).
 
